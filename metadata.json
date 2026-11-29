@@ -1,0 +1,6 @@
+{
+  "name": "Apex Dropzone — 3D Open-World Simulator",
+  "description": "3D Open-World City Simulator with East & West Mega-Cities, Drivable Vehicles & Cyber Bikes, Physics Crash Deformation, and Local & Cloud Save Persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
